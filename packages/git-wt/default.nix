@@ -6,7 +6,7 @@ pkgs.buildGoModule (finalAttrs: {
   version = pkgs.lib.removePrefix "v" sources.git-wt.version;
 
   # Updated by scripts/update-deps.sh alongside the version in _sources/generated.nix.
-  vendorHash = "sha256-4oGxkBdKUARLPbsl0lUdTZ3x4tyYD014dBaB6tyxI1w=";
+  vendorHash = "sha256-4/YKaHt7YdVq7uuCWxatYcM9vvrp22HX/CG2MkMBpMQ=";
 
   subPackages = [ "cmd/git-wt" ];
 

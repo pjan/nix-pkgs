@@ -6,7 +6,7 @@ pkgs.buildNpmPackage {
   version = pkgs.lib.removePrefix "v" sources.playwright-mcp.version;
 
   # Updated by scripts/update-deps.sh alongside the version in _sources/generated.nix.
-  npmDepsHash = "sha256-wU/ePAWr+1snpICE7JJlvFISjzYlphjz6z4GlF+droA=";
+  npmDepsHash = "sha256-BT7SSz54Vh6gVIdQPjGSPf7VPQK943Vey6zRfp14nhM=";
 
   # Prevent playwright from trying to download browsers in the sandbox.
   npmFlags = [ "--ignore-scripts" ];

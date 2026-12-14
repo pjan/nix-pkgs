@@ -45,10 +45,10 @@ src.regex = '"version":"(\d+\.\d+\.\d+)"'
 fetch.url = "https://registry.npmjs.org/rea-agents/-/rea-agents-$ver.tgz"
 
 [bmad-method]
-# Built from the GitHub tag (ships package-lock.json); skip web-bundles-* tags.
-src.github_tag = "bmad-code-org/BMAD-METHOD"
+# Built from the GitHub tag of bmad-installer (ships package-lock.json).
+src.github_tag = "bmad-code-org/bmad-installer"
 src.include_regex = '^v\d+\.\d+\.\d+$'
-fetch.github = "bmad-code-org/BMAD-METHOD"
+fetch.github = "bmad-code-org/bmad-installer"
 
 [circle-cli]
 # npm tarball without a lockfile; its devDependencies are private (see packages/circle-cli).

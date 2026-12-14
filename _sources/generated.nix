@@ -8,40 +8,40 @@
 {
   bmad-method = {
     pname = "bmad-method";
-    version = "v6.12.4";
+    version = "v7.2.1";
     src = fetchFromGitHub {
       owner = "bmad-code-org";
-      repo = "BMAD-METHOD";
-      rev = "v6.12.4";
+      repo = "bmad-installer";
+      rev = "v7.2.1";
       fetchSubmodules = false;
-      sha256 = "sha256-L7vh/45gsmWXMDBAA9Jx9YjN1zyoKzWIhwn/SKMkjVo=";
+      sha256 = "sha256-4m7p+qCIWhzskKhyupphbUh138q6NE/GyCHOnHXtVAE=";
     };
   };
   chrome-devtools-mcp = {
     pname = "chrome-devtools-mcp";
-    version = "1.14.0";
+    version = "1.16.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.14.0.tgz";
-      sha256 = "sha256-bC6yvfxN0O12KAT+CGibjcIXu5NaWD4CN8nMNHzez4o=";
+      url = "https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.16.0.tgz";
+      sha256 = "sha256-uDgx43xQTAGx1kygMPBdaihY9vhRiAehNPAXTueRqsU=";
     };
   };
   circle-cli = {
     pname = "circle-cli";
-    version = "1.4.0";
+    version = "1.5.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@circle-fin/cli/-/cli-1.4.0.tgz";
-      sha256 = "sha256-kxfnGNX86YJkFMStN/dUTq6zAzo/LE2tpEckbpjuNAc=";
+      url = "https://registry.npmjs.org/@circle-fin/cli/-/cli-1.5.0.tgz";
+      sha256 = "sha256-0PLUSlc0PHh4tLZRMuBnRRHtjh4gIMjbNZBLUD8bueY=";
     };
   };
   git-wt = {
     pname = "git-wt";
-    version = "v3.1.0";
+    version = "v3.1.1";
     src = fetchFromGitHub {
       owner = "ahmedelgabri";
       repo = "git-wt";
-      rev = "v3.1.0";
+      rev = "v3.1.1";
       fetchSubmodules = false;
-      sha256 = "sha256-6jCVPWIpj09wISexamYslzmgwlqIL3RDRfYFgmkcPIA=";
+      sha256 = "sha256-0OwFdFT043ibjwmwxf9xdGDIU7RDg1VNXMvWBkbTRqk=";
     };
   };
   googleworkspace-cli = {
@@ -54,37 +54,37 @@
   };
   playwright-mcp = {
     pname = "playwright-mcp";
-    version = "v0.0.86";
+    version = "v0.0.87";
     src = fetchFromGitHub {
       owner = "microsoft";
       repo = "playwright-mcp";
-      rev = "v0.0.86";
+      rev = "v0.0.87";
       fetchSubmodules = false;
-      sha256 = "sha256-A5JMAsY5f9wxen1u+oVDNQL3l7M+VqSiGnxpkqaX74g=";
+      sha256 = "sha256-kYh099EgKnF9q+utAeKRwjdH4brJLiRWy3sn54ccODU=";
     };
   };
   rea-agents = {
     pname = "rea-agents";
-    version = "6.10.1";
+    version = "7.1.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/rea-agents/-/rea-agents-6.10.1.tgz";
-      sha256 = "sha256-6M8IyfqVTpmPyIaMI/qOX1GM25VTSI7CJ7MaO7aQMVA=";
+      url = "https://registry.npmjs.org/rea-agents/-/rea-agents-7.1.0.tgz";
+      sha256 = "sha256-pd8XwAf9aoUHKjaMm5RPV2mRhZCc3u5pDQuidMvr9Dk=";
     };
   };
   salesforce-cli = {
     pname = "salesforce-cli";
-    version = "2.159.7";
+    version = "2.161.16";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@salesforce/cli/-/cli-2.159.7.tgz";
-      sha256 = "sha256-Sd7zQGxwFZHFphWmXx+Q81eiDRCMgvN6gkgZ14OdvoM=";
+      url = "https://registry.npmjs.org/@salesforce/cli/-/cli-2.161.16.tgz";
+      sha256 = "sha256-pNVYv4FsVhJicZboyxHFZdwPStYS2CF9oQTVg5b4Iq0=";
     };
   };
   tinycast = {
     pname = "tinycast";
-    version = "0.17.0";
+    version = "0.19.1";
     src = fetchurl {
-      url = "https://github.com/abue-ammar/tinycast/releases/download/v0.17.0/Tinycast-0.17.0.dmg";
-      sha256 = "sha256-1OCyM1cGxUF6Se+P+ZOPBkYNAfDLzLIISBT2kH23TTE=";
+      url = "https://github.com/abue-ammar/tinycast/releases/download/v0.19.1/Tinycast-0.19.1.dmg";
+      sha256 = "sha256-UPfCrr9pT4EoNcH102XHukv4NGYSFOa43KRpi+TmLcw=";
     };
   };
 }
