@@ -25,7 +25,7 @@ pkgs.buildNpmPackage {
     sourceRoot = "package";
     postPatch = copyLockfile;
     name = "salesforce-cli-${sources.salesforce-cli.version}-npm-deps";
-    hash = "sha256-d56P8ZFWdoJZBatxe+Bv5g5s1JMyk4xfFDHUGLZLVxY=";
+    hash = "sha256-DvzosE6f8HTpig1xXjgB8HvkdB440SDoOb2i2JSBSZ8=";
   };
 
   sourceRoot = "package";
