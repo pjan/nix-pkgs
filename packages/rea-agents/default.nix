@@ -22,7 +22,7 @@ pkgs.buildNpmPackage (finalAttrs: {
     sourceRoot = "package";
     postPatch = copyLockfile;
     name = "rea-agents-${sources.rea-agents.version}-npm-deps";
-    hash = "sha256-FczMGxZPiXaOPQAMPdCeA0R0I369yrwZ9biK6209Xl8=";
+    hash = "sha256-YWy9IOPehx7YkKmGaXCrxeOEgW8v6pu7QFpDi70oojY=";
   };
 
   sourceRoot = "package";

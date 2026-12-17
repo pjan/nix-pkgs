@@ -65,18 +65,18 @@
   };
   rea-agents = {
     pname = "rea-agents";
-    version = "7.1.0";
+    version = "7.2.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/rea-agents/-/rea-agents-7.1.0.tgz";
-      sha256 = "sha256-pd8XwAf9aoUHKjaMm5RPV2mRhZCc3u5pDQuidMvr9Dk=";
+      url = "https://registry.npmjs.org/rea-agents/-/rea-agents-7.2.0.tgz";
+      sha256 = "sha256-HEnqLfIYeh3LgK3UonHMmBKT2cuZGEEo3OiWB5V9k/g=";
     };
   };
   salesforce-cli = {
     pname = "salesforce-cli";
-    version = "2.161.16";
+    version = "2.162.7";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@salesforce/cli/-/cli-2.161.16.tgz";
-      sha256 = "sha256-pNVYv4FsVhJicZboyxHFZdwPStYS2CF9oQTVg5b4Iq0=";
+      url = "https://registry.npmjs.org/@salesforce/cli/-/cli-2.162.7.tgz";
+      sha256 = "sha256-xhcij+tIRhF5PZMip1k706JVx28VmjffQ3EyP9859MQ=";
     };
   };
   tinycast = {
