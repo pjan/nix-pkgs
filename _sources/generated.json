@@ -29,11 +29,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-uDgx43xQTAGx1kygMPBdaihY9vhRiAehNPAXTueRqsU=",
+            "sha256": "sha256-wdc528GzNFveQIXM5tke1N5Md8wIDQIBln7tlBvZoAM=",
             "type": "url",
-            "url": "https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.16.0.tgz"
+            "url": "https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.17.0.tgz"
         },
-        "version": "1.16.0"
+        "version": "1.17.0"
     },
     "circle-cli": {
         "cargoLock": null,
@@ -100,12 +100,12 @@
             "name": null,
             "owner": "microsoft",
             "repo": "playwright-mcp",
-            "rev": "v0.0.87",
-            "sha256": "sha256-kYh099EgKnF9q+utAeKRwjdH4brJLiRWy3sn54ccODU=",
+            "rev": "v0.0.88",
+            "sha256": "sha256-MWWhtazf8dG/IIKO89TmRvX5JzKlFR7uGfGn6h3WEbE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.0.87"
+        "version": "v0.0.88"
     },
     "rea-agents": {
         "cargoLock": null,

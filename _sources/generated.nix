@@ -19,10 +19,10 @@
   };
   chrome-devtools-mcp = {
     pname = "chrome-devtools-mcp";
-    version = "1.16.0";
+    version = "1.17.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.16.0.tgz";
-      sha256 = "sha256-uDgx43xQTAGx1kygMPBdaihY9vhRiAehNPAXTueRqsU=";
+      url = "https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.17.0.tgz";
+      sha256 = "sha256-wdc528GzNFveQIXM5tke1N5Md8wIDQIBln7tlBvZoAM=";
     };
   };
   circle-cli = {
@@ -54,13 +54,13 @@
   };
   playwright-mcp = {
     pname = "playwright-mcp";
-    version = "v0.0.87";
+    version = "v0.0.88";
     src = fetchFromGitHub {
       owner = "microsoft";
       repo = "playwright-mcp";
-      rev = "v0.0.87";
+      rev = "v0.0.88";
       fetchSubmodules = false;
-      sha256 = "sha256-kYh099EgKnF9q+utAeKRwjdH4brJLiRWy3sn54ccODU=";
+      sha256 = "sha256-MWWhtazf8dG/IIKO89TmRvX5JzKlFR7uGfGn6h3WEbE=";
     };
   };
   rea-agents = {
