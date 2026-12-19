@@ -81,10 +81,10 @@
   };
   tinycast = {
     pname = "tinycast";
-    version = "0.19.1";
+    version = "0.22.0";
     src = fetchurl {
-      url = "https://github.com/abue-ammar/tinycast/releases/download/v0.19.1/Tinycast-0.19.1.dmg";
-      sha256 = "sha256-UPfCrr9pT4EoNcH102XHukv4NGYSFOa43KRpi+TmLcw=";
+      url = "https://github.com/abue-ammar/tinycast/releases/download/v0.22.0/Tinycast-0.22.0.dmg";
+      sha256 = "sha256-76VVdfGuPdgNfb9aznvxAwPuOxoQAa3ooCySWKLCIvg=";
     };
   };
 }
