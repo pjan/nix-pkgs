@@ -6,7 +6,7 @@ pkgs.buildNpmPackage {
   version = pkgs.lib.removePrefix "v" sources.bmad-method.version;
 
   # Updated by scripts/update-deps.sh alongside the version in _sources/generated.nix.
-  npmDepsHash = "sha256-Yj6K2AAZz5ArBKR03jIDwQHdD79aL/ULNwosFUdKfGE=";
+  npmDepsHash = "sha256-eymCjZVlmkLN1wMN1t3cua0l+TDUwXBRJcezxUz++Nc=";
 
   dontNpmBuild = true;
 

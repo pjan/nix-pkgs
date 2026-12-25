@@ -8,13 +8,13 @@
 {
   bmad-method = {
     pname = "bmad-method";
-    version = "v7.2.1";
+    version = "v7.3.0";
     src = fetchFromGitHub {
       owner = "bmad-code-org";
       repo = "bmad-installer";
-      rev = "v7.2.1";
+      rev = "v7.3.0";
       fetchSubmodules = false;
-      sha256 = "sha256-4m7p+qCIWhzskKhyupphbUh138q6NE/GyCHOnHXtVAE=";
+      sha256 = "sha256-GVJlYNPqIkrz8dwUbKIoqkYOHc9YHSuaB+iUp8ZyFrs=";
     };
   };
   chrome-devtools-mcp = {
@@ -27,10 +27,10 @@
   };
   circle-cli = {
     pname = "circle-cli";
-    version = "1.5.0";
+    version = "1.5.1";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@circle-fin/cli/-/cli-1.5.0.tgz";
-      sha256 = "sha256-0PLUSlc0PHh4tLZRMuBnRRHtjh4gIMjbNZBLUD8bueY=";
+      url = "https://registry.npmjs.org/@circle-fin/cli/-/cli-1.5.1.tgz";
+      sha256 = "sha256-nk40j6z+pSAeWaA3nzwq1ikrUBZ0icdd+o+cF/Ne+wA=";
     };
   };
   git-wt = {
@@ -81,10 +81,10 @@
   };
   tinycast = {
     pname = "tinycast";
-    version = "0.22.0";
+    version = "0.23.0";
     src = fetchurl {
-      url = "https://github.com/abue-ammar/tinycast/releases/download/v0.22.0/Tinycast-0.22.0.dmg";
-      sha256 = "sha256-76VVdfGuPdgNfb9aznvxAwPuOxoQAa3ooCySWKLCIvg=";
+      url = "https://github.com/abue-ammar/tinycast/releases/download/v0.23.0/Tinycast-0.23.0.dmg";
+      sha256 = "sha256-xWLsiLf3Rd6QDEImcgd2jGbgJmzbbHNX6soIj71sAP0=";
     };
   };
 }

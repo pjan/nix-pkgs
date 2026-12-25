@@ -19,7 +19,7 @@ pkgs.buildNpmPackage {
     sourceRoot = "package";
     postPatch = copyLockfile;
     name = "circle-cli-${sources.circle-cli.version}-npm-deps";
-    hash = "sha256-xi9ndXMMLCqK+MH7Ij7YGAKk5B88XCO59RymvPJqpBI=";
+    hash = "sha256-imMj14g0lHpUotf3jL1GRFKlM69oOwvcWT2Fzvrg87o=";
   };
 
   sourceRoot = "package";
