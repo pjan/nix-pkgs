@@ -35,13 +35,13 @@
   };
   git-wt = {
     pname = "git-wt";
-    version = "v3.1.1";
+    version = "v4.0.0";
     src = fetchFromGitHub {
       owner = "ahmedelgabri";
       repo = "git-wt";
-      rev = "v3.1.1";
+      rev = "v4.0.0";
       fetchSubmodules = false;
-      sha256 = "sha256-0OwFdFT043ibjwmwxf9xdGDIU7RDg1VNXMvWBkbTRqk=";
+      sha256 = "sha256-dZJmkmp9KQoa5LHsQSoCht4aO8hPK0zyzO31PipMcW0=";
     };
   };
   googleworkspace-cli = {

@@ -64,12 +64,12 @@
             "name": null,
             "owner": "ahmedelgabri",
             "repo": "git-wt",
-            "rev": "v3.1.1",
-            "sha256": "sha256-0OwFdFT043ibjwmwxf9xdGDIU7RDg1VNXMvWBkbTRqk=",
+            "rev": "v4.0.0",
+            "sha256": "sha256-dZJmkmp9KQoa5LHsQSoCht4aO8hPK0zyzO31PipMcW0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.1.1"
+        "version": "v4.0.0"
     },
     "googleworkspace-cli": {
         "cargoLock": null,
